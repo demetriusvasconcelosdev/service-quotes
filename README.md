@@ -15,3 +15,15 @@ The native screen in src/ui consumes quotes rules from src/domain. The state hoo
 ## Verification
 
 Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Informe duas unidades de R$ 350,00 e aplique 10% de desconto. O orçamento nasce como rascunho no valor de R$ 630,00.
+
+_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+
+| Dados do serviço e desconto | Rascunho com o total calculado |
+| --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Dados do serviço e desconto"> | <img src="docs/fluxo/2.png" width="310" alt="Rascunho com o total calculado"> |
+<!-- /fluxo -->
